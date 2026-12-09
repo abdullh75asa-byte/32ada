@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Text Include="CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="common.hpp" />
+    <ClInclude Include="offsets.hpp" />
+    <ClInclude Include="hook.hpp" />
+    <ClInclude Include="scanner.hpp" />
+    <ClInclude Include="ui.hpp" />
+    <ClInclude Include="re2source.h">
+      <Filter>loader</Filter>
+    </ClInclude>
+    <ClInclude Include="injector.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="hook.cpp" />
+    <ClCompile Include="scanner.cpp" />
+    <ClCompile Include="ui.cpp" />
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="injector.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="FiveMDumpe1r.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="loader">
+      <UniqueIdentifier>{933921f7-3465-4426-adc8-97b872781511}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
